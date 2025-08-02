@@ -1,0 +1,40 @@
+{
+  "name": "perplexity-web-mcp-bridge",
+  "version": "1.0.0",
+  "description": "A bridge that connects Perplexity's web interface to the MCP (Model Context Protocol) ecosystem",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "perplexity-web-mcp-bridge": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "dev": "node bin/cli.js --dev"
+  },
+  "keywords": [
+    "perplexity",
+    "mcp",
+    "model-context-protocol",
+    "browser-extension",
+    "ai"
+  ],
+  "author": "Sukarth Acharya <https://github.com/sukarth>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sukarth/perplexity-web-mcp-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sukarth/perplexity-web-mcp-bridge/issues"
+  },
+  "homepage": "https://github.com/sukarth/perplexity-web-mcp-bridge#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "chalk": "^5.0.0",
+    "commander": "^11.0.0",
+    "ora": "^7.0.0",
+    "ws": "^8.0.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

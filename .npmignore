@@ -1,0 +1,50 @@
+# Development files
+test_files/
+md-files/
+old/
+extension/
+
+# Documentation (keep only essential ones)
+CONTRIBUTING.md
+
+# IDE files
+.vscode/
+.idea/
+
+# Git files
+.git/
+.gitignore
+
+# Test and development
+*.test.js
+*.spec.js
+test/
+tests/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Development dependencies
+.eslintrc*
+.prettierrc*
+tsconfig.json
+webpack.config.js
+
+# CI files
+.github/
+.travis.yml
+.circleci/
+
+# Build artifacts not needed for npm
+dist/
+build/
